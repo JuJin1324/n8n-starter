@@ -2,6 +2,27 @@
 
 이 프로젝트는 n8n에서 Google Gemini API를 활용한 자동화 워크플로우 예제입니다.
 
+## 사전 준비
+
+### n8n 설치 및 실행
+
+1. **n8n 글로벌 설치**
+   ```bash
+   npm install n8n -g
+   ```
+
+2. **n8n 서버 실행**
+   ```bash
+   n8n
+   ```
+
+3. **웹 브라우저에서 접속**
+   - http://localhost:5678
+
+### API 키 준비
+
+- Google AI Studio에서 Gemini API 키 발급: https://aistudio.google.com/app/apikey
+
 ## 파일 설명
 
 - `n8n-gemini-workflow.json`: n8n에 import할 수 있는 워크플로우 JSON 파일
